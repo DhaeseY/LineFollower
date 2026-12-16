@@ -28,4 +28,12 @@ snelheid: _nog te meten_
 - [Gebruiksaanwijzing](gebruiksaanwijzing/readme.md): bediening, kalibratie en Bluetooth-commando's
 - [Bill of materials](bill%20of%20materials/readme.md): onderdelen en prijzen
 - [Technische tekeningen](technische%20tekeningen): elektrisch schema, assemblage en 3D-printbestanden
-- [Code](code/finaal): firmware (PlatformIO)
+- [Finale code](code/finaal/readme.md): firmware (PlatformIO)
+- [Basisprogramma](code/basis/readme.md): parameters, EEPROM, interrupt en Bluetooth
+- [Proofs of concept](code/proof%20of%20concepts/readme.md): [H-brug](code/proof%20of%20concepts/hbridge/readme.md), [sensoren](code/proof%20of%20concepts/sensor/readme.md), [interrupt](code/proof%20of%20concepts/interrupt/readme.md) en [draadloze communicatie](code/proof%20of%20concepts/wireless%20communication/readme.md)
+
+## foto en video
+
+- [foto van de robot](images/PictureOfRobot.png)
+- [video parcours 1](images/ParcoursLineFolower.mp4)
+- [video parcours 2](images/ParcoursLineFolower2.mp4)
