@@ -1,7 +1,7 @@
 # Gebruiksaanwijzing
 
 ### code aanpassen en uploaden
-De code is een PlatformIO-project in [Code/LineFollowerCode](../Code/LineFollowerCode).
+De code is een PlatformIO-project in [code/finaal](../code/finaal).
 - Installeer VS Code met de extensie **PlatformIO IDE** en open die map.
 - Verbind de robot via USB. Het board gebruikt een CH343-USB-chip. Verschijnt er geen COM-poort? Installeer dan de CH343-driver van WCH.
 - Gebruik **Upload** om de code te uploaden en **Serial Monitor** (115200 baud) om de berichten van de robot te lezen.
@@ -76,7 +76,7 @@ Deze instellingen pas je aan met `set <naam> <waarde>`, zonder opnieuw te upload
 | `calspeed` / `caltime` | 80 / 3000 | snelheid en duur (ms) van de kalibratie |
 | `loop` | 5 | regelperiode (ms) |
 
-De standaardwaarden staan in [include/config.h](../Code/LineFollowerCode/include/config.h). Daar staan ook de vaste instellingen die je enkel via de code wijzigt, zoals de pinnen, `HARDWARE_TEST` (`true` = motortest in plaats van rijden) en `BLUETOOTH` (`false` = Bluetooth uit).
+De standaardwaarden staan in [include/config.h](../code/finaal/include/config.h). Daar staan ook de vaste instellingen die je enkel via de code wijzigt, zoals de pinnen, `HARDWARE_TEST` (`true` = motortest in plaats van rijden) en `BLUETOOTH` (`false` = Bluetooth uit).
 
 Zo stem je de regeling af:
 1. Begin met een lage `speed` en alleen `kp`.

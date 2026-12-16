@@ -1,6 +1,6 @@
 # LineFollower
 
-<img src="media/images/MainReadMePicture.png" alt="LineFollower" width="500"/>
+<img src="images/MainReadMePicture.png" alt="LineFollower" width="500"/>
 
 ## specificaties
 
@@ -24,8 +24,8 @@ snelheid: _nog te meten_
 
 ## documentatie
 
-- [Instructable](Instructable/Readme.md): de robot bouwen
-- [Gebruiksaanwijzing](Gebruiksaanwijzing/Readme.md): bediening, kalibratie en Bluetooth-commando's
-- [Bill of materials](Bill%20of%20materials/Readme.md): onderdelen en prijzen
-- [Technische tekeningen](Technische%20tekeningen): elektrisch schema, assemblage en 3D-printbestanden
-- [Code](Code/LineFollowerCode): firmware (PlatformIO)
+- [Instructable](instructable/readme.md): de robot bouwen
+- [Gebruiksaanwijzing](gebruiksaanwijzing/readme.md): bediening, kalibratie en Bluetooth-commando's
+- [Bill of materials](bill%20of%20materials/readme.md): onderdelen en prijzen
+- [Technische tekeningen](technische%20tekeningen): elektrisch schema, assemblage en 3D-printbestanden
+- [Code](code/finaal): firmware (PlatformIO)

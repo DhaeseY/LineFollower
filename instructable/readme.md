@@ -5,20 +5,20 @@ Bouwhandleiding voor de LineFollower: een lijnvolgende robot met een ESP32-S3, e
 Benodigd gereedschap: soldeerbout en soldeertin, kniptang, striptang, krimpkous, multimeter, 3D-printer, USB-kabel en een pc met VS Code + PlatformIO.
 
 ### stap 1: onderdelen bestellen
-Bestel alle onderdelen uit de [bill of materials](../Bill%20of%20materials/Readme.md). Leg alles klaar en controleer of niets ontbreekt.
+Bestel alle onderdelen uit de [bill of materials](../bill%20of%20materials/readme.md). Leg alles klaar en controleer of niets ontbreekt.
 
 ### stap 2: onderdelen 3D-printen
-Print de onderdelen uit de map [Technische tekeningen/Mechanisch](../Technische%20tekeningen/Mechanisch):
+Print de onderdelen uit de map [technische tekeningen/mechanisch](../technische%20tekeningen/mechanisch):
 
 | Bestand | Onderdeel | Aantal |
 |---|---|:---:|
-| [BaseFrame.STL](../Technische%20tekeningen/Mechanisch/BaseFrame.STL) | grondplaat van het chassis | 1 |
-| [HatFrame.STL](../Technische%20tekeningen/Mechanisch/HatFrame.STL) | bovenframe | 1 |
-| [MotorHolder.STL](../Technische%20tekeningen/Mechanisch/MotorHolder.STL) | houder voor één N20-motor | 2 |
-| [Glider.STL](../Technische%20tekeningen/Mechanisch/Glider.STL) | glijpunt: het derde steunpunt naast de twee wielen | 1 |
-| [BatteryHolder.STL](../Technische%20tekeningen/Mechanisch/BatteryHolder.STL) | houder voor één LiPo-cel | 2 |
+| [BaseFrame.STL](../technische%20tekeningen/mechanisch/BaseFrame.STL) | grondplaat van het chassis | 1 |
+| [HatFrame.STL](../technische%20tekeningen/mechanisch/HatFrame.STL) | bovenframe | 1 |
+| [MotorHolder.STL](../technische%20tekeningen/mechanisch/MotorHolder.STL) | houder voor één N20-motor | 2 |
+| [Glider.STL](../technische%20tekeningen/mechanisch/Glider.STL) | glijpunt: het derde steunpunt naast de twee wielen | 1 |
+| [BatteryHolder.STL](../technische%20tekeningen/mechanisch/BatteryHolder.STL) | houder voor één LiPo-cel | 2 |
 
-Bekijk in de assemblage ([LineFollower Mechanisch.EASM](../Technische%20tekeningen/Mechanisch/LineFollower%20Mechanisch.EASM), te openen met eDrawings of SolidWorks) hoe alles samenkomt.
+Bekijk in de assemblage ([LineFollower Mechanisch.EASM](../technische%20tekeningen/mechanisch/LineFollower%20Mechanisch.EASM), te openen met eDrawings of SolidWorks) hoe alles samenkomt.
 - PLA volstaat. Een laaghoogte van 0,4 mm en 20 % infill zijn een goed vertrekpunt.
 - Verwijder na het printen alle support en controleer of de motoren en de print goed passen.
 
@@ -29,10 +29,10 @@ Soldeer female pin headers op de prototype-print (90 × 70 mm) voor het ESP32-S3
 - Prik het ESP32-S3-board in het breakout board.
 
 ### stap 4: verbindingen solderen
-Soldeer de verbindingen volgens het [elektrisch schema](../Technische%20tekeningen/LineFollower%20Elektrisch.pdf):
+Soldeer de verbindingen volgens het [elektrisch schema](../technische%20tekeningen/elektronisch/LineFollower%20Elektrisch.pdf):
 
 | Van | Naar |
-|---|---|:---:|
+|---|---|
 | DRV8833 IN1 / IN2 / IN3 / IN4 | GPIO41 / GPIO40 / GPIO39 / GPIO38 |
 | DRV8833 SLEEP | GPIO42 |
 | DRV8833 FAULT | GPIO1 |
@@ -70,7 +70,7 @@ Plaats elke LiPo-cel (CS-CWE700SL, 3,7 V) in een eigen 3D-geprinte BatteryHolder
 
 ### stap 8: code uploaden
 1. Installeer [VS Code](https://code.visualstudio.com/) met de extensie **PlatformIO IDE**.
-2. Open de map [Code/LineFollowerCode](../Code/LineFollowerCode) in VS Code.
+2. Open de map [code/finaal](../code/finaal) in VS Code.
 3. Verbind het ESP32-S3-board via USB met de pc. Windows ziet het als "USB-Enhanced-SERIAL CH343". Installeer de CH343-driver van WCH als er geen COM-poort verschijnt.
 4. Klik in PlatformIO op **Upload** en wacht tot je `SUCCESS` ziet.
 
@@ -87,4 +87,4 @@ De eerste keer staat de code in **hardwaretestmodus** (`HARDWARE_TEST = true` in
 Zet `HARDWARE_TEST` op `false` in `include/config.h` en upload de code opnieuw. Daarna mag de USB-kabel los.
 
 ### stap 11: gebruiken
-Volg de stappen in de [gebruiksaanwijzing](../Gebruiksaanwijzing/Readme.md).
+Volg de stappen in de [gebruiksaanwijzing](../gebruiksaanwijzing/readme.md).
