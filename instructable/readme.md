@@ -74,7 +74,7 @@ Plaats elke LiPo-cel (CS-CWE700SL, 3,7 V) in een eigen 3D-geprinte BatteryHolder
 3. Verbind het ESP32-S3-board via USB met de pc. Windows ziet het als "USB-Enhanced-SERIAL CH343". Installeer de CH343-driver van WCH als er geen COM-poort verschijnt.
 4. Klik in PlatformIO op **Upload** en wacht tot je `SUCCESS` ziet.
 
-De eerste keer staat de code in **hardwaretestmodus** (`HARDWARE_TEST = true` in `include/config.h`).
+Zet voor de eerste keer `HARDWARE_TEST` op `true` in `include/config.h` voordat je uploadt. De robot start dan in **hardwaretestmodus** (nodig voor stap 9).
 
 ### stap 9: hardware testen
 1. Open de seriële monitor (115200 baud) en zet de robot aan.
