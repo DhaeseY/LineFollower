@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="Arial, Helvetica, sans-serif">
+<rect width="1000" height="600" fill="#fff"/>
+<text x="20" y="30" font-size="18" text-anchor="start" fill="#222" font-weight="bold">Schema proof of concept: H-brug (DRV8833)</text>
+<rect x="140" y="100" width="190" height="250" rx="4" fill="#ffffd0" stroke="#8b1a1a" stroke-width="2"/>
+<text x="235" y="76" font-size="15" text-anchor="middle" fill="#8b1a1a" font-weight="bold">U1</text>
+<text x="235" y="92" font-size="12" text-anchor="middle" fill="#555" font-weight="normal">ESP32-S3-WROOM-1 N16R8</text>
+<text x="322" y="135" font-size="13" text-anchor="end" fill="#222" font-weight="normal">GPIO41</text>
+<text x="322" y="165" font-size="13" text-anchor="end" fill="#222" font-weight="normal">GPIO40</text>
+<text x="322" y="195" font-size="13" text-anchor="end" fill="#222" font-weight="normal">GPIO39</text>
+<text x="322" y="225" font-size="13" text-anchor="end" fill="#222" font-weight="normal">GPIO38</text>
+<text x="322" y="255" font-size="13" text-anchor="end" fill="#222" font-weight="normal">GPIO42</text>
+<text x="322" y="285" font-size="13" text-anchor="end" fill="#222" font-weight="normal">GPIO1</text>
+<text x="322" y="325" font-size="13" text-anchor="end" fill="#222" font-weight="normal">GND</text>
+<rect x="50" y="146" width="60" height="28" rx="4" fill="#e8eefc" stroke="#2244cc" stroke-width="2"/>
+<text x="80" y="165" font-size="13" text-anchor="middle" fill="#2244cc" font-weight="bold">USB</text>
+<polyline points="110,160 140,160" fill="none" stroke="#2244cc" stroke-width="2"/>
+<text x="80" y="192" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">voeding +</text>
+<text x="80" y="206" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">seriële monitor</text>
+<rect x="500" y="100" width="190" height="290" rx="4" fill="#ffffd0" stroke="#8b1a1a" stroke-width="2"/>
+<text x="595" y="76" font-size="15" text-anchor="middle" fill="#8b1a1a" font-weight="bold">U2</text>
+<text x="595" y="92" font-size="12" text-anchor="middle" fill="#555" font-weight="normal">DRV8833</text>
+<text x="508" y="135" font-size="13" text-anchor="start" fill="#222" font-weight="normal">IN1</text>
+<text x="508" y="165" font-size="13" text-anchor="start" fill="#222" font-weight="normal">IN2</text>
+<text x="508" y="195" font-size="13" text-anchor="start" fill="#222" font-weight="normal">IN3</text>
+<text x="508" y="225" font-size="13" text-anchor="start" fill="#222" font-weight="normal">IN4</text>
+<text x="508" y="255" font-size="13" text-anchor="start" fill="#222" font-weight="normal">nSLEEP</text>
+<text x="508" y="285" font-size="13" text-anchor="start" fill="#222" font-weight="normal">nFAULT</text>
+<text x="508" y="325" font-size="13" text-anchor="start" fill="#222" font-weight="normal">GND</text>
+<polyline points="330,130 500,130" fill="none" stroke="#0a8a0a" stroke-width="2"/>
+<polyline points="330,160 500,160" fill="none" stroke="#0a8a0a" stroke-width="2"/>
+<polyline points="330,190 500,190" fill="none" stroke="#0a8a0a" stroke-width="2"/>
+<polyline points="330,220 500,220" fill="none" stroke="#0a8a0a" stroke-width="2"/>
+<polyline points="330,250 500,250" fill="none" stroke="#0a8a0a" stroke-width="2"/>
+<polyline points="330,280 500,280" fill="none" stroke="#0a8a0a" stroke-width="2"/>
+<polyline points="330,320 500,320" fill="none" stroke="#2244cc" stroke-width="2"/>
+<circle cx="415" cy="320" r="4" fill="#2244cc"/>
+<polyline points="415,320 415,332" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="403,332 427,332" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="408,337 422,337" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="412,342 418,342" fill="none" stroke="#2244cc" stroke-width="2"/>
+<text x="415" y="358" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">GND</text>
+<text x="682" y="140" font-size="13" text-anchor="end" fill="#222" font-weight="normal">OUT1</text>
+<text x="682" y="170" font-size="13" text-anchor="end" fill="#222" font-weight="normal">OUT2</text>
+<polyline points="690,135 800,135 800,135" fill="none" stroke="#d22" stroke-width="2"/>
+<polyline points="690,165 800,165" fill="none" stroke="#2244cc" stroke-width="2"/>
+<circle cx="824" cy="150" r="28" fill="#fff" stroke="#8b1a1a" stroke-width="2"/>
+<text x="824" y="156" font-size="18" text-anchor="middle" fill="#8b1a1a" font-weight="bold">M</text>
+<text x="862" y="147" font-size="13" text-anchor="start" fill="#222" font-weight="normal">M1 (A, links)</text>
+<text x="862" y="163" font-size="11" text-anchor="start" fill="#222" font-weight="normal">GA12-N20 6 V</text>
+<text x="790" y="130" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">+</text>
+<text x="790" y="181" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">−</text>
+<text x="682" y="230" font-size="13" text-anchor="end" fill="#222" font-weight="normal">OUT3</text>
+<text x="682" y="260" font-size="13" text-anchor="end" fill="#222" font-weight="normal">OUT4</text>
+<polyline points="690,225 800,225 800,225" fill="none" stroke="#d22" stroke-width="2"/>
+<polyline points="690,255 800,255" fill="none" stroke="#2244cc" stroke-width="2"/>
+<circle cx="824" cy="240" r="28" fill="#fff" stroke="#8b1a1a" stroke-width="2"/>
+<text x="824" y="246" font-size="18" text-anchor="middle" fill="#8b1a1a" font-weight="bold">M</text>
+<text x="862" y="237" font-size="13" text-anchor="start" fill="#222" font-weight="normal">M2 (B, rechts)</text>
+<text x="862" y="253" font-size="11" text-anchor="start" fill="#222" font-weight="normal">GA12-N20 6 V</text>
+<text x="790" y="220" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">+</text>
+<text x="790" y="271" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">−</text>
+<text x="682" y="355" font-size="13" text-anchor="end" fill="#222" font-weight="normal">VM (VCC)</text>
+<polyline points="690,350 760,350 760,470 690,470" fill="none" stroke="#d22" stroke-width="2"/>
+<polyline points="690,470 652,452" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="690" cy="470" r="4" fill="#d22"/>
+<circle cx="650" cy="470" r="4" fill="#d22"/>
+<text x="670" y="500" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">SW1 ON/OFF</text>
+<polyline points="650,470 560,470" fill="none" stroke="#d22" stroke-width="2"/>
+<polyline points="560,454 560,486" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="550,462 550,478" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="538,454 538,486" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="528,462 528,478" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="528,470 470,470" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="470,470 470,482" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="458,482 482,482" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="463,487 477,487" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="467,492 473,492" fill="none" stroke="#2244cc" stroke-width="2"/>
+<text x="470" y="508" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">GND</text>
+<text x="544" y="444" font-size="13" text-anchor="middle" fill="#222" font-weight="normal">2× LiPo in serie, 7,4 V</text>
+<text x="572" y="490" font-size="13" text-anchor="start" fill="#222" font-weight="normal">+</text>
+<text x="508" y="490" font-size="13" text-anchor="start" fill="#222" font-weight="normal">−</text>
+<text x="20" y="570" font-size="12" text-anchor="start" fill="#555" font-weight="normal">Alle GND’s zijn met elkaar verbonden. De ESP32-S3 krijgt voeding via USB, de motoren via de batterij.</text>
+</svg>
