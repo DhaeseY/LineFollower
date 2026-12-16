@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" font-family="Arial, Helvetica, sans-serif">
+<rect width="820" height="460" fill="#fff"/>
+<text x="20" y="30" font-size="18" text-anchor="start" fill="#222" font-weight="bold">Schema proof of concept: start/stop-interrupt</text>
+<rect x="140" y="90" width="190" height="220" rx="4" fill="#ffffd0" stroke="#8b1a1a" stroke-width="2"/>
+<text x="235" y="66" font-size="15" text-anchor="middle" fill="#8b1a1a" font-weight="bold">U1</text>
+<text x="235" y="82" font-size="12" text-anchor="middle" fill="#555" font-weight="normal">ESP32-S3-WROOM-1 N16R8</text>
+<text x="322" y="145" font-size="13" text-anchor="end" fill="#222" font-weight="normal">GPIO45</text>
+<text x="322" y="225" font-size="13" text-anchor="end" fill="#222" font-weight="normal">GPIO8</text>
+<text x="322" y="290" font-size="13" text-anchor="end" fill="#222" font-weight="normal">GND</text>
+<rect x="50" y="136" width="60" height="28" rx="4" fill="#e8eefc" stroke="#2244cc" stroke-width="2"/>
+<text x="80" y="155" font-size="13" text-anchor="middle" fill="#2244cc" font-weight="bold">USB</text>
+<polyline points="110,150 140,150" fill="none" stroke="#2244cc" stroke-width="2"/>
+<text x="80" y="182" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">voeding +</text>
+<text x="80" y="196" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">seriële monitor</text>
+<polyline points="330,140 640,140 640,190" fill="none" stroke="#0a8a0a" stroke-width="2"/>
+<circle cx="640" cy="190" r="4" fill="#222"/>
+<circle cx="640" cy="230" r="4" fill="#222"/>
+<polyline points="654,186 654,234" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="654,210 670,210" fill="none" stroke="#222" stroke-width="2"/>
+<text x="680" y="206" font-size="13" text-anchor="start" fill="#222" font-weight="normal">SW2</text>
+<text x="680" y="222" font-size="13" text-anchor="start" fill="#222" font-weight="normal">Start/Stop</text>
+<polyline points="640,230 640,300" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="640,300 640,312" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="628,312 652,312" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="633,317 647,317" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="637,322 643,322" fill="none" stroke="#2244cc" stroke-width="2"/>
+<text x="640" y="338" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">GND</text>
+<polyline points="330,220 460,220 460,236" fill="none" stroke="#0a8a0a" stroke-width="2"/>
+<rect x="452" y="236" width="16" height="44" fill="#fff" stroke="#8b1a1a" stroke-width="2"/>
+<text x="476" y="254" font-size="13" text-anchor="start" fill="#222" font-weight="normal">R2</text>
+<text x="476" y="270" font-size="13" text-anchor="start" fill="#222" font-weight="normal">1 kΩ</text>
+<polyline points="460,280 460,300" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M447 300h26l-13 22z" fill="#fff" stroke="#8b1a1a" stroke-width="2"/><path d="M447 322h26" stroke="#8b1a1a" stroke-width="2"/><path d="M478 306l12 8m-5 -1l5 1l-1 -5M478 314l12 8m-5 -1l5 1l-1 -5" stroke="#8b1a1a" fill="none" stroke-width="1.5"/>
+<text x="496" y="310" font-size="13" text-anchor="start" fill="#222" font-weight="normal">D2</text>
+<text x="496" y="326" font-size="13" text-anchor="start" fill="#222" font-weight="normal">Busy</text>
+<polyline points="460,322 460,345" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="460,345 460,357" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="448,357 472,357" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="453,362 467,362" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="457,367 463,367" fill="none" stroke="#2244cc" stroke-width="2"/>
+<text x="460" y="383" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">GND</text>
+<polyline points="330,285 370,285 370,300" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="370,300 370,312" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="358,312 382,312" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="363,317 377,317" fill="none" stroke="#2244cc" stroke-width="2"/>
+<polyline points="367,322 373,322" fill="none" stroke="#2244cc" stroke-width="2"/>
+<text x="370" y="338" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">GND</text>
+<text x="20" y="425" font-size="12" text-anchor="start" fill="#555" font-weight="normal">De interne pull-up van GPIO45 houdt de ingang hoog; een druk trekt hem naar GND.</text>
+<text x="20" y="443" font-size="12" text-anchor="start" fill="#555" font-weight="normal">GPIO45 is een strapping-pin: plaats hier geen externe pull-up.</text>
+</svg>
