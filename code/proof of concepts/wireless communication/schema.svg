@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" font-family="Arial, Helvetica, sans-serif">
+<rect width="820" height="360" fill="#fff"/>
+<text x="20" y="30" font-size="18" text-anchor="start" fill="#222" font-weight="bold">Schema proof of concept: draadloze communicatie (Bluetooth LE)</text>
+<rect x="140" y="100" width="190" height="170" rx="4" fill="#ffffd0" stroke="#8b1a1a" stroke-width="2"/>
+<text x="235" y="76" font-size="15" text-anchor="middle" fill="#8b1a1a" font-weight="bold">U1</text>
+<text x="235" y="92" font-size="12" text-anchor="middle" fill="#555" font-weight="normal">ESP32-S3-WROOM-1 N16R8</text>
+<rect x="50" y="146" width="60" height="28" rx="4" fill="#e8eefc" stroke="#2244cc" stroke-width="2"/>
+<text x="80" y="165" font-size="13" text-anchor="middle" fill="#2244cc" font-weight="bold">USB</text>
+<polyline points="110,160 140,160" fill="none" stroke="#2244cc" stroke-width="2"/>
+<text x="80" y="192" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">voeding +</text>
+<text x="80" y="206" font-size="11" text-anchor="middle" fill="#222" font-weight="normal">seriële monitor</text>
+<text x="322" y="165" font-size="13" text-anchor="end" fill="#222" font-weight="normal">BLE-antenne</text>
+<text x="322" y="182" font-size="11" text-anchor="end" fill="#555" font-weight="normal">(op de module)</text>
+<rect x="590" y="90" width="110" height="190" rx="12" fill="#e8eefc" stroke="#2244cc" stroke-width="2"/><rect x="600" y="108" width="90" height="146" fill="#fff" stroke="#2244cc"/>
+<text x="645" y="80" font-size="15" text-anchor="middle" fill="#2244cc" font-weight="bold">Smartphone</text>
+<text x="645" y="150" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">Serial</text>
+<text x="645" y="166" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">Bluetooth</text>
+<text x="645" y="182" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">Terminal</text>
+<path d="M345 155H575m-10 -6l10 6l-10 6" fill="none" stroke="#2244cc" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="460" y="146" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">TX: notify (ESP32 → smartphone)</text>
+<path d="M575 205H345m10 -6l-10 6l10 6" fill="none" stroke="#2244cc" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="460" y="196" font-size="12" text-anchor="middle" fill="#222" font-weight="normal">RX: write (smartphone → ESP32)</text>
+<text x="460" y="235" font-size="12" text-anchor="middle" fill="#555" font-weight="normal">Nordic UART Service</text>
+<text x="20" y="335" font-size="12" text-anchor="start" fill="#555" font-weight="normal">Er zijn geen externe componenten nodig: Bluetooth LE zit in de ESP32-S3.</text>
+</svg>
