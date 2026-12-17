@@ -16,11 +16,11 @@ batterijen: 2× LiPo 3,7 V CS-CWE700SL in serie (7,4 V)
 
 draadloze communicatie: Bluetooth LE (ingebouwd in de ESP32-S3)
 
-afstand sensor - motoren: _nog te meten_
+afstand sensor - motoren: _9cm_
 
-gewicht: _nog te meten_
+gewicht: _277g_
 
-snelheid: _nog te meten_
+snelheid: _0.218m/s_
 
 ## documentatie
 
