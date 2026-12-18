@@ -18,6 +18,7 @@
 | 13 | Verbindingsdraad | Elektrische bedrading | Recup | € 1,00 | 1 | € 1,00 |
 | 14 | Pin Headers | Male/Female aansluitpinnen | Recup | € 1,00 | 1 | € 1,00 |
 | 15 | 3D-geprinte onderdelen | Chassis en bevestigingen (3D-print) | Nieuw | € 5,00 | 1 | € 5,00 |
-| | | | | | **Totaal** | **€ 75,54** |
+| 16 | MP1584EN-buck converter | DC-DC step-down spanningsregelaar met instelbare uitgangsspanning | Nieuw | € 0,79 | 1 | € 0,79 |
+| | | | | | **Totaal** | **€ 76,33** |
 
 *Alle prijzen zijn indicatieve richtprijzen en niet noodzakelijk de werkelijk betaalde bedragen. Verzendkosten zijn niet inbegrepen.*
