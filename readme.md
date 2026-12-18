@@ -16,10 +16,9 @@ batterijen: 2× LiPo 3,7 V CS-CWE700SL in serie (7,4 V)
 
 draadloze communicatie: Bluetooth LE (ingebouwd in de ESP32-S3)
 
-<<<<<<< HEAD
-afstand sensor - motoren: *9 cm*
+afstand sensor - motoren: *9cm*
 
-gewicht: *277 g*
+gewicht: *277g*
 
 snelheid: *0.218 m/s*
 
@@ -38,3 +37,4 @@ snelheid: *0.218 m/s*
 * [foto van de robot](images/PictureOfRobot.png)
 * [video parcours 1](images/ParcoursLineFolower.mp4)
 * [video parcours 2](images/ParcoursLineFolower2.mp4)
+

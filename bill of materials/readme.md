@@ -18,8 +18,10 @@
 |14|Pin Headers|Male/Female aansluitpinnen|Recup|€ 1,00|1|€ 1,00|
 |15|3D-geprinte onderdelen|Chassis en bevestigingen (3D-print)|Nieuw|€ 5,00|1|€ 5,00|
 |16|MP1584EN-buck converter|DC-DC step-down spanningsregelaar met instelbare uitgangsspanning|Nieuw|€ 0,79|1|€ 0,79|
-|17| SkyRC e3 LiPo-lader | 2S/3S LiPo-balanslader, 230 V AC, laadstroom 1,2 A | Nieuw | € 18,50 | 1 | € 18,50 |
-|18| Mini-zwenkwiel 360° | Zelfklevend kogelwiel voor ondersteuning van het chassis | Nieuw | € 1,08 | 1 | € 1,08 |
-| | | | | | **Totaal** | **€ 95,91** |
-*Alle prijzen zijn indicatieve richtprijzen en niet noodzakelijk de werkelijk betaalde bedragen. Verzendkosten zijn niet inbegrepen.*
+|17|SkyRC e3 LiPo-lader|2S/3S LiPo-balanslader, 230 V AC, laadstroom 1,2 A|Nieuw|€ 18,50|1|€ 18,50|
+|18|Mini-zwenkwiel 360°|Zelfklevend kogelwiel voor ondersteuning van het chassis|Nieuw|€ 1,08|1|€ 1,08|
+||||||**Totaal**|**€ 95,91**|
+|*Alle prijzen zijn indicatieve richtprijzen en niet noodzakelijk de werkelijk betaalde bedragen. Verzendkosten zijn niet inbegrepen.*|||||||
+
+
 
